@@ -213,3 +213,5 @@ __marimo__/
 /iso20022.ttl
 /tsv-business/*.tsv
 /tsv-full/*.tsv
+tsv-business.zip
+tsv-full.zip
